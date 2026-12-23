@@ -31,4 +31,4 @@ if st.button("Predict"):
 
     prediction = model.predict(input_data)
 
-    st.success(f"Predicted House Price: {prediction[0]:.2f}")E
+    st.success(f"Predicted House Price: {prediction[0]:.2f}")
